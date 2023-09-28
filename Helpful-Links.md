@@ -6,3 +6,4 @@ I ran this line from the link: npm install --save-dev @babel/plugin-proposal-pri
 
 When you clone the repository, run npm install from the project directory, and then npm start. npm start will not work otherwise because the dependencies were not installed.
 
+[Project settings Short](https://youtube.com/shorts/Xrgddey8jcA?si=8jO0jKvPPjDErkGl)
